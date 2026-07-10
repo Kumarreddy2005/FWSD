@@ -1,18 +1,23 @@
 {
+  "_comment": "package.json tracks what packages your project needs so anyone can run it with just 'npm install'. Think of it like an identity card for your project—it tells 'Who am I?', 'What do I need?', and 'How do I run?'.",
+
   "name": "student-feedback-form-backend",
   "version": "1.0.0",
   "description": "Express and MongoDB Atlas backend for the Student Feedback Form demo.",
   "main": "server.js",
+
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js"
   },
+
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
     "mongoose": "^8.9.5"
   },
+
   "devDependencies": {
     "nodemon": "^3.1.9"
   }

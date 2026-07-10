@@ -1,12 +1,31 @@
 <!doctype html>
+<!-- Tells the browser that this document uses HTML5 -->
+
 <html lang="en">
   <head>
+    <!-- Character encoding (supports almost all characters and languages) -->
     <meta charset="UTF-8" />
+
+    <!-- Makes the website responsive on mobile devices -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Title displayed in the browser tab -->
     <title>Student Feedback Form</title>
   </head>
+
   <body>
+    <!--
+      React does not write HTML directly inside index.html.
+      Instead, React injects all components into this div.
+      Think of it as the root container of the React application.
+    -->
     <div id="root"></div>
+
+    <!--
+      Loads the main React file.
+      main.jsx starts the React application and renders the App component
+      inside the div with id="root".
+    -->
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
